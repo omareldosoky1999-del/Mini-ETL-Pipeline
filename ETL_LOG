@@ -1,0 +1,12 @@
+2026-03-02 11:55:42,961 - --ETL JOB Started
+2026-03-02 11:55:42,977 - Data transformation completed
+2026-03-02 11:55:42,981 - completed saving successfully
+2026-03-02 11:58:14,511 - --ETL JOB Started
+2026-03-02 11:58:14,519 - Data transformation completed
+2026-03-02 11:58:14,519 - error with loading data and ETL Failed 'module' object is not callable
+2026-03-02 20:18:39,280 - --ETL JOB Started
+2026-03-02 20:18:39,287 - Data transformation completed
+2026-03-02 20:18:39,289 - completed saving successfully
+2026-03-02 20:19:06,399 - --ETL JOB Started
+2026-03-02 20:19:06,406 - Data transformation completed
+2026-03-02 20:19:06,408 - completed saving successfully
